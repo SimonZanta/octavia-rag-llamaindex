@@ -1,0 +1,6 @@
+.venv/
+.ve/
+__pycache__/
+.env
+doc/*.pdf
+storage/
