@@ -11,6 +11,17 @@ The manual is not in the repo. Download the [Škoda Octavia III facelift owner's
 
 Other editions: replace `07-2019` in the link with `11-2016`, `02-2017`, `05-2017`, `11-2017`, `07-2018` or `11-2018`. Czech: replace `/en/` with `/cs/`.
 
+## Gemini API key
+
+1. Go to [aistudio.google.com/apikey](https://aistudio.google.com/apikey) and sign in with a personal Google account.
+2. Click **Create API key**. If it asks for a Google Cloud project, let it create a new one.
+3. Put the key into `.env`:
+   ```
+   GOOGLE_API_KEY=AIza...
+   ```
+
+The free tier needs no credit card. Over the limit you get 429 errors, not a bill. Don't link a billing account to the project, or the key moves to the paid tier.
+
 ## Run
 
 ```
