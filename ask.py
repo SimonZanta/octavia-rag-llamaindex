@@ -48,6 +48,12 @@ Context:  {context_str}
 
 queryEngine.update_prompts({"response_synthesizer:text_qa_template": promptTemplate})
 
-retrieve = queryEngine.query('Tire pressure in winter')
+print('Which thing are we fixing today?')
+question = input()
+
+try:
+    retrieve = queryEngine.query(question)
+except Exception as e:
+    retrieve = 'There was problem with your request. Try again in few minutes.'
 
 print(retrieve)
